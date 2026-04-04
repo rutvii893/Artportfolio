@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    div {
+      padding: 10px;
+      color: white;
+    }
+    .static {position: static; background: gray;}
+    .relative {position: relative; top: 20px; left: 20px; background: blue;}
+    .absolute-container {position: relative; background: lightgray; height: 150px;}
+    .absolute {position: absolute; top: 10px; left: 10px; background: red;}
+    .fixed {position: fixed; top: 0; background: green; width: 100%;}
+    .sticky {position: sticky; top: 0; background: purple;}
+  </style>
+</head>
+<body>
+
+<div class="static">Static</div>
+<div class="relative">Relative</div>
+
+<div class="absolute-container">
+  Container (Relative)
+  <div class="absolute">Absolute inside container</div>
+</div>
+
+<div class="fixed">Fixed Header</div>
+
+<div style="height: 1000px; margin-top: 60px;">
+  <div class="sticky">Sticky Element</div>
+  Scroll to see the sticky element in action.
+</div>
+
+</body>
+</html>

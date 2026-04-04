@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple  Calculator</title>
+  
+</head>
+<body>
+
+  <h2>Simple  Calculator</h2>
+
+  <label>A:</label><br>
+  <input type="text" id="A"><br>
+<select id="operator">
+  <option value="+">+</option>
+  <option value="-">-</option>
+  <option value="*">*</option>
+  <option value="/">/</option> 
+ 
+</select><br>
+  <label>B:</label><br>
+  <input type="text" id="B"><br>
+
+
+  <button onclick="calculateInterest()">Calculate</button>
+  <div id="result"></div>
+  <button id="click" onclick="buttonChange()">Click Here</button>
+ <div> 
+  <img src="E:\Website\image.jpeg" height="200px" width="200px" id="image"><br>
+  <button id="round" onclick="changeproperty()">Round</button>
+ </div>
+  <script>
+    function calculateInterest() {
+      const p = parseFloat(document.getElementById('A').value);
+      const r = parseFloat(document.getElementById('B').value);
+      const operator = document.getElementById('operator').value;
+ let result= '';
+      if (isNaN(p) || isNaN(r) ) {
+        result="invalid";
+      }
+      else {
+        switch(operator){
+          case '+':
+          result =p+r;
+          break;
+           case '-':
+          result =p-r;
+          break;
+           case '*':
+          result =p*r;
+          break;
+           case '/':
+          result =p/r;
+          break; 
+         
+        }
+      }
+
+      document.getElementById('result').innerText = 'Result ' + result;
+    }
+    function buttonChange() {
+  const button = document.getElementById("click");
+  button.innerText = "Clicked!";
+  button.style.backgroundColor = "#C5B0CD";
+  button.style.color = "black";
+  button.disabled = true;
+  button.style.borderRadius = "50px";
+    
+};
+function changeproperty()
+{
+  const img=document.getElementById("image");
+   img.style.width = "200px";
+   img.style.height = "200px";
+   img.style.borderRadius = "50%";
+  img.style.transition = "border-radius 0.3s ease";
+
+}
+  </script>
+
+</body>
+</html>
+

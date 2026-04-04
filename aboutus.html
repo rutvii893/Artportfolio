@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #FFEAEA;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      margin: 20px 0;
+      font-size: 36px;
+      color: #4a2c2a;
+    }
+
+    .intro {
+      text-align: center;
+      font-weight: bold;
+      max-width: 800px;
+      margin: 0 auto 30px;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    /* Team/Info grid */
+    .team-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .team-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .team-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    .team-card img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 4px solid #D9A299;
+    }
+
+    .team-card strong {
+      display: block;
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: #4a2c2a;
+    }
+
+    .team-card p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    /* Contact link */
+    .contact {
+      text-align: center;
+      margin: 30px 0;
+      font-size: 16px;
+    }
+
+    .contact a {
+      color: #b35e52;
+      text-decoration: none;
+      font-weight: bold;
+      border-bottom: 2px solid transparent;
+      transition: 0.3s;
+    }
+
+    .contact a:hover {
+      border-bottom: 2px solid #b35e52;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      background-color: #D9A299;
+       color: white;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>About Us</h1>
+
+  <div class="intro">
+    <p>Welcome to Art Portfolio! We are a passionate team dedicated to providing quality services since 2025.</p>
+    <p>Our mission is to make something better for our customers worldwide.</p>
+    <p>We believe in innovation, trust, and customer satisfaction.</p>
+  </div>
+
+  <!-- Team Grid -->
+  <div class="team-container">
+    <div class="team-card">
+      <img src="image.jpeg" alt="Founder">
+      <strong>Founder</strong>
+      <p>Passionate about innovation and design. Founded the company in 2020 with a vision to make tech simple and human-centered.</p>
+    </div>
+
+    <div class="team-card">
+      <img src="https://i.pinimg.com/736x/53/2d/82/532d8262d7452797be541d08b5b3d8ce.jpg" alt="Frontend Developer">
+      <strong>Frontend Developer</strong>
+      <p>Passionate about creating user-friendly web experiences using HTML, CSS, and JavaScript. Always excited to learn and build clean, responsive designs.</p>
+    </div>
+
+    <div class="team-card">
+      <img src="https://i.pinimg.com/736x/51/81/e9/5181e98f7bdd11afe9dee1d7335be639.jpg" alt="Our Journey">
+      <strong>Our Journey</strong>
+      <p>Started as a small team in a garage. Now we serve clients globally with our creative solutions and strong work ethic.</p>
+    </div>
+
+    <div class="team-card">
+      <img src="Screenshot 2025-07-22 101405.png" alt="Our Mission">
+      <strong>Our Mission</strong>
+      <p>To empower individuals and businesses through cutting-edge digital tools, education, and service.</p>
+    </div>
+
+    <div class="team-card">
+      <img src="https://cdn.prod.website-files.com/5ee7039040ea6efb80d7521c/5ffd8f52003154ccddc03af0_A%20pleasant%20milestone.jpeg" alt="Milestones">
+      <strong>Milestones</strong>
+      <p>We are working hard to achieve our milestone, and we will achieve it sooner with your support.</p>
+    </div>
+
+    <div class="team-card">
+      <img src="https://i.pinimg.com/736x/67/fc/28/67fc283245b5d0e7a8b168f39d8c59de.jpg" alt="Clients">
+      <strong>What Clients Say</strong>
+      <p>“Working with this team was a game-changer! Excellent support and amazing results.” – Happy Client</p>
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <div class="contact">
+    <p>Want to know more? <a href="contactus.html">Contact us here</a>.</p>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Rutvi's Art Portfolio. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
